@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="WalkSafe Vision 測試版"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp" />
+
+    <Switch
+        android:id="@+id/switchSystem"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="啟用風險判斷系統" />
+
+    <Switch
+        android:id="@+id/switchScreenOn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="模擬螢幕亮起"
+        android:layout_marginTop="20dp" />
+
+    <Switch
+        android:id="@+id/switchAngleValid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="模擬角度符合（25°~75°）"
+        android:layout_marginTop="12dp" />
+
+    <Switch
+        android:id="@+id/switchWalking"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="模擬 Walking"
+        android:layout_marginTop="12dp" />
+
+    <TextView
+        android:id="@+id/txtStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="系統尚未啟動"
+        android:textSize="16sp"
+        android:layout_marginTop="24dp" />
+
+</LinearLayout>
